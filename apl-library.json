@@ -1,20 +1,20 @@
 {
-  "name": "gaze_ocr",
-  "package": "gaze-ocr",
-  "version": "1.0.0",
-  "title": "مكتبة gaze_ocr — مكتبة gaze_ocr للغة APL للغة APL",
-  "description": "مكتبة gaze_ocr للغة APL. كلمات عربية للغة APL تلف حزمة gaze_ocr.",
-  "entry": "gaze_ocr_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "gaze-ocr"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "gaze_ocr"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-gaze_ocr"
+ "name": "gaze_ocr",
+ "package": "gaze-ocr",
+ "version": "1.0.0",
+ "title": "مكتبة gaze_ocr للغة APL",
+ "description": "مكتبة gaze_ocr للغة APL. كلمات عربية للغة APL تلف حزمة gaze_ocr.",
+ "entry": "gaze_ocr_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "gaze-ocr"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "gaze_ocr"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-gaze_ocr"
 }
