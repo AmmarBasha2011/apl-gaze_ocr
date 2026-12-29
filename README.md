@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة gaze_ocr للغة APL
 
 مكتبة gaze_ocr للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `gaze_ocr`.
